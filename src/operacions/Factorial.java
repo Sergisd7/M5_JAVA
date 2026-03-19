@@ -11,6 +11,7 @@ public class Factorial {
 	    }
 	    Factorial fmenos1 = new Factorial();
 	    return n * fmenos1.factorialRecursiu(n - 1);
+	    
 	}
 
 	public double factorialIteratiu(int n) {
